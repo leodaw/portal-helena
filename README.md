@@ -31,3 +31,6 @@ RC11: Leia RELEASE_PD_RC11.md, LESSONS_LEARNED_RC11.md e execute scripts/qa_rc10
 
 
 Atualização RC11: veja RELEASE_PD_RC11.md.
+
+
+RC12: consulte RELEASE_PD_RC12.md.
